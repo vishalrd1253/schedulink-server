@@ -1,0 +1,9 @@
+
+eureka:
+  client:
+    service-url:
+<<<<<<< HEAD
+      defaultZone: http://eureka-server:8761/eureka/
+=======
+      defaultZone: http://eureka-server:8761/eureka/	
+>>>>>>> 7432cf6 (schedulink final release)

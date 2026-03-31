@@ -1,0 +1,20 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: schedulink-system-service
+
+  datasource:
+    url: jdbc:postgresql://ep-super-cloud-a125b71d-pooler.ap-southeast-1.aws.neon.tech/schedulink-system?user=neondb_owner&password=npg_5DfFPyxb9tud&sslmode=require&channelBinding=require
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
